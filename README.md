@@ -14,7 +14,7 @@
                                      
                                                 see my int at the bottom!! 
                  
-                         ( if you have a problem with me talk to me about it like a normal person 🙂. )
+                         ( if you have a problem with me talk to me about it please ! 🙂. )
 
                                       
                       ( if i follow someone problematic PLEASE tell me by whispering or through my atabook. )
@@ -29,9 +29,10 @@
   <img width="1200" height="81" alt="7" src="https://github.com/user-attachments/assets/1a0ec3f8-8574-4ef7-8557-9e78a2a78dee" />
   <table align="center"><th> 
   <details><summary> <br>$\text{\small\it\color{#F7AFD0FF}int!!}$</summary> 
-  <br> other fans of my interests!! 
+  <br> other fans of my interests listed below!!
+  <br> ^^ The Loud House , Inanimate Insanity , Dandy's World , Loomian Legacy , Murder Drones , Pop Team Epic , Objectified !!
   <br> Fossilberry , brightvision , Flowerhour , ArtisticShow , Joll shippers!!
-  <br> Lauren Bousfield listeners!!
+  <br> Lauren Bousfield , Motionless In White , Maidcore , listeners!!
 
    
  
