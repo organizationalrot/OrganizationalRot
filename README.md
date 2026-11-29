@@ -15,7 +15,7 @@ $$\color{#a10b56}{ ☆  ; 19  ☆ }$$
    [ata!](https://mepad.atabook.org) |  [strawpage!](https://brushalover.straw.page) | [Organizational Rot](https://youtu.be/pRxO5auVzRk?si=aoeJo6ldDJ8Pi4ns)
 <p align="center">
   <a href="https://github.com/kittinan/spotify-github-profile">
-    <img src="https://spotify-github-profile.kittinanx.com/api/view?uid=31fuvf6u6vtjned2qetyncscwpma&cover_image=true&theme=novatorem&show_offline=false&background_color=000000&interchange=false&profanity=false&hide_remaster=false&bar_color=e859b4&bar_color_cover=false">
+    <img src="https://spotify-github-profile.kittinanx.com/api/view?uid=31fuvf6u6vtjned2qetyncscwpma&cover_image=true&theme=novatorem&show_offline=false&background_color=000000&interchange=false&profanity=false&hide_remaster=false&bar_color=a10b56&bar_color_cover=false">
   </a>
 </p>
 <img width="1280" height="160" alt="x9yvou" src="https://github.com/user-attachments/assets/c236b94f-3da9-48f5-91d4-3b16fa1cfce8" />
