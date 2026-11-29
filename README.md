@@ -1,3 +1,7 @@
+<img width="40" height="40" alt="tumblr_989e97a17d7b6979e2b35561639ea5d4_06ec0f8c_75" src="https://github.com/user-attachments/assets/3d44d8a3-7674-4fec-a780-d0c0cb9fe9e6" />
+
+<img width="1280" height="160" alt="x9yvou" src="https://github.com/user-attachments/assets/c236b94f-3da9-48f5-91d4-3b16fa1cfce8" />
+
 <img width="1000" height="400" alt="34e15c_3c251f9ba1de476fb1b38db089bf8e1fmv2" src="https://github.com/user-attachments/assets/6247f55e-cbb2-4948-9eb9-d7e7ff30bc12" />
 
 
@@ -6,7 +10,7 @@
                                       
                     ( if i follow someone problematic PLEASE tell me by whispering or through my atabook. )
 
-
+<img width="1280" height="160" alt="x9yvou" src="https://github.com/user-attachments/assets/c236b94f-3da9-48f5-91d4-3b16fa1cfce8" />
          
    <table align="center"><th>
    <img width="100" height="100" alt="latest" src="https://github.com/user-attachments/assets/7c58e8ca-f3e1-43be-bba3-38b786b43372" />
