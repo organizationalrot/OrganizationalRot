@@ -8,7 +8,7 @@
 $$\color{#a10b56}{ ☆ ; Cinder |  Luan ☆ }$$ 
  $$\color{#a10b56}{ ☆ ; Cxh    |  anytime!! ☆  }$$ 
     
-   <img width="300" height="300" alt="34e15c_85dedb670fc24e90947ced70c9a9ae85~mv2" src="https://github.com/user-attachments/assets/e68f7a83-8677-4b2d-a97f-8530f4bc77fc" />
+   <img width="200" height="200" alt="34e15c_85dedb670fc24e90947ced70c9a9ae85~mv2" src="https://github.com/user-attachments/assets/e68f7a83-8677-4b2d-a97f-8530f4bc77fc" />
 
    
    [ata!](https://mepad.atabook.org) |  [strawpage!](https://brushalover.straw.page) |
