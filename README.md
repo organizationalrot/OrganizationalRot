@@ -26,7 +26,7 @@ $$\color{#a10b56}{ ☆  ; 19  ☆ }$$
 
   <details><summary> <br>$\text{\small\it\color{#a10b56}int!!}$</summary> 
   <br> other fans of my interests listed below!!
-  <br> ^^ The Loud House , Inanimate Insanity , Dandy's World , Loomian Legacy , Murder Drones , Pop Team Epic , Objectified !!
+  <br> ^^ The Loud House , Inanimate Insanity , Loomian Legacy , Murder Drones , Pop Team Epic , Objectified !!
   <br> Fossilberry , brightvision , Flowerhour , ArtisticShow , Joll shippers!!
   <br> Lauren Bousfield , Motionless In White , Maidcore , listeners!!
 
