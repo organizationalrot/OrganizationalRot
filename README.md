@@ -12,7 +12,11 @@ $$\color{#a10b56}{ ☆  ; 19  ☆ }$$
    <img width="200" height="200" alt="34e15c_85dedb670fc24e90947ced70c9a9ae85~mv2" src="https://github.com/user-attachments/assets/e68f7a83-8677-4b2d-a97f-8530f4bc77fc" />
 
    
-   [ata!](https://mepad.atabook.org) |  [strawpage!](https://brushalover.straw.page) | [Organizational Rot](https://youtu.be/pRxO5auVzRk?si=aoeJo6ldDJ8Pi4ns)
+   [ata!](https://mepad.atabook.org) 
+    
+⚞ favorite Lauren Bousfield albums  ⚟
+  
+  [Salesforce](https://open.spotify.com/intl-es/album/2WF6s07d3KND00hWUQYATU?si=__gfEy7qR6e7n0dJjhv70g) | [Palimpsest](https://open.spotify.com/intl-es/album/5oB3sekkk94otxGM6aBkU1?si=ohuM-461SqKowu3k5PWG6A) | [Grievances and Dead Malls](https://open.spotify.com/intl-es/album/5qSXIwYtBLBNKr69IT667Q?si=swi1lgrcS7OborYPyh2ASw) | [Fire Songs](https://open.spotify.com/intl-es/album/4eQSWAlVLvRNeMjoNKO6qK?si=Fzptvm9VTVOHocnAjv54Fg) | [Avalon Vales](https://open.spotify.com/intl-es/album/5WRBcV6WZfq1gM5sEIHCtU?si=ikYlKnpXQYyMkiIhJLp95Q)
 <p align="center">
   <a href="https://github.com/kittinan/spotify-github-profile">
     <img src="https://spotify-github-profile.kittinanx.com/api/view?uid=31fuvf6u6vtjned2qetyncscwpma&cover_image=true&theme=novatorem&show_offline=false&background_color=000000&interchange=false&profanity=false&hide_remaster=false&bar_color=a10b56&bar_color_cover=false">
