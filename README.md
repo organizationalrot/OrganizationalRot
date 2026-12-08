@@ -28,13 +28,16 @@ $$\color{#a10b56}{ ☆  ; 19  ☆ }$$
    <img width="100" height="100" alt="latest" src="https://github.com/user-attachments/assets/7c58e8ca-f3e1-43be-bba3-38b786b43372" />
 
 
-  <details><summary> <br>$\text{\small\it\color{#a10b56}int!!}$</summary> 
+  <details><summary> <br>$\text{\small\it\color{#a10b56}int + dni }$</summary> 
+   int section
   <br> other fans of my interests listed below!!
   <br> ^^ The Loud House , Inanimate Insanity , Loomian Legacy , Murder Drones , Pop Team Epic , Objectified 
   <br> Lauren Bousfield , Motionless In White , Maidcore , listeners!!
-
-   
- 
+  
+   <br> dni section
+   <br> basic criteria
+   <br> dandy's world fandom (unless you're already my friend)
+   <br> do NOT argue with me about my dni in my ata book 😭😭 ive seen people do this in my friends ata just dni
  
   
 <img width="49" height="25" alt="fccf9334" src="https://github.com/user-attachments/assets/1af067c0-7c28-46e8-8a01-c942658bf78a" />
