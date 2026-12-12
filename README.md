@@ -12,7 +12,7 @@ $$\color{#a10b56}{ ☆  ; 19  ☆ }$$
    <img width="200" height="200" alt="34e15c_85dedb670fc24e90947ced70c9a9ae85~mv2" src="https://github.com/user-attachments/assets/e68f7a83-8677-4b2d-a97f-8530f4bc77fc" />
 
    
-   [ata!](https://mepad.atabook.org) | [colormytree!](https://colormytree.me/2026/01M9M5GS1SVDETCX20PDKRFT1C) | [strawpage!](lisaloud.straw.page)
+   [ata!](https://mepad.atabook.org) | [colormytree!](https://colormytree.me/2026/01M9M5GS1SVDETCX20PDKRFT1C) | [strawpage!](https://lisaloud.straw.page/)
 
 
     
