@@ -38,7 +38,6 @@ $$\color{#a10b56}{ ☆  ; 19  ☆ }$$
   
    <br> dni section
    <br> basic criteria
-   <br> dandy's world fandom (unless you're already my friend)
    <br> do NOT argue with me about my dni in my ata book 😭😭 ive seen people do this in my friends ata just dni
  
   
