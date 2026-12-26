@@ -33,7 +33,7 @@ $$\color{#a10b56}{ ☆  ; 19  ☆ }$$
   <details><summary> <br>$\text{\small\it\color{#a10b56}int + dni }$</summary> 
    int section
   <br> other fans of my interests listed below!!
-  <br> ^^ The Loud House , Inanimate Insanity , Loomian Legacy , Murder Drones , Pop Team Epic , Objectified 
+  <br> ^^ The Loud House , Inanimate Insanity , Loomian Legacy , Murder Drones , Pop Team Epic , Objectified , TFMI 
   <br> Lauren Bousfield , Motionless In White , Maidcore , listeners!!
   
    <br> dni section
