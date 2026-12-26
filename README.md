@@ -38,6 +38,7 @@ $$\color{#a10b56}{ ☆  ; 19  ☆ }$$
   
    <br> dni section
    <br> basic criteria
+   <br> weird yumeshippers - what i mean by "weird yumeshippers is if im using a pony of a character you yume with and you start treating me like im said character and act romantic "its my partner :3" no im not insta block 😐. (i dont mind yume/self shippers at all just dont be like this)
    <br> do NOT argue with me about my dni in my ata book 😭😭 ive seen people do this in my friends ata just dni
  
   
