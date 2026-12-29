@@ -5,7 +5,7 @@
 <img width="1000" height="400" alt="34e15c_3c251f9ba1de476fb1b38db089bf8e1fmv2" src="https://github.com/user-attachments/assets/6247f55e-cbb2-4948-9eb9-d7e7ff30bc12" />
 <div align="center">
  
-$$\color{#a10b56}{ ☆ ; Cinder |  Luan ☆ }$$ 
+$$\color{#a10b56}{ ☆ ; Cinder |  MePad ☆ }$$ 
 $$\color{#a10b56}{ ☆  ; 19  ☆ }$$
  $$\color{#a10b56}{ ☆ ; Cxh    |  anytime!! ☆  }$$ 
     
